@@ -1,0 +1,62 @@
+<!-- ============================================================
+  Universal Café & Restaurant — Primary Logo (SVG)
+  Color Variants:
+    .logo-primary  → red #C62828 + gold #FFC107
+    .logo-dark     → charcoal #212121 + gold #FFC107
+    .logo-white    → all white (for dark backgrounds)
+  ============================================================ -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 80" role="img" aria-label="Universal Café & Restaurant Logo">
+  <defs>
+    <style>
+      .logo-icon-cup    { fill: #C62828; }
+      .logo-icon-steam  { fill: none; stroke: #FFC107; stroke-width: 1.5; stroke-linecap: round; }
+      .logo-icon-fork   { fill: #FFC107; }
+      .logo-text-main   { font-family: 'Montserrat', 'Arial Black', sans-serif; font-weight: 800; fill: #212121; font-size: 18px; letter-spacing: 1px; }
+      .logo-text-sub    { font-family: 'Open Sans', Arial, sans-serif; font-weight: 400; fill: #C62828; font-size: 8px; letter-spacing: 3px; }
+      .logo-tagline     { font-family: 'Open Sans', Arial, sans-serif; fill: #FFC107; font-size: 6.5px; letter-spacing: 1.5px; font-style: italic; }
+      /* Dark variant */
+      .logo-dark .logo-text-main  { fill: #212121; }
+      .logo-dark .logo-icon-cup   { fill: #212121; }
+      /* White variant */
+      .logo-white .logo-icon-cup    { fill: #ffffff; }
+      .logo-white .logo-icon-fork   { fill: #ffffff; }
+      .logo-white .logo-icon-steam  { stroke: #ffffff; }
+      .logo-white .logo-text-main   { fill: #ffffff; }
+      .logo-white .logo-text-sub    { fill: #ffffff; }
+      .logo-white .logo-tagline     { fill: #ffffff; }
+    </style>
+  </defs>
+
+  <!-- ── Coffee Cup Icon ── -->
+  <!-- Cup body -->
+  <path class="logo-icon-cup"
+    d="M12 28 L16 52 Q16 56 20 56 L44 56 Q48 56 48 52 L52 28 Z"
+    rx="2"/>
+  <!-- Cup handle -->
+  <path class="logo-icon-cup"
+    d="M48 34 Q60 34 60 42 Q60 50 48 50" fill="none" stroke="#C62828" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Saucer -->
+  <ellipse class="logo-icon-cup" cx="32" cy="58" rx="22" ry="4"/>
+  <!-- Steam wisps -->
+  <path class="logo-icon-steam" d="M24 24 Q22 18 24 12 Q26 6 24 1"/>
+  <path class="logo-icon-steam" d="M32 22 Q30 16 32 10 Q34 4 32 0"/>
+  <path class="logo-icon-steam" d="M40 24 Q38 18 40 12 Q42 6 40 1"/>
+  <!-- Fork (left of cup) -->
+  <g class="logo-icon-fork" transform="translate(4, 26)">
+    <rect x="0" y="0" width="1.5" height="22" rx="0.5"/>
+    <rect x="3" y="0" width="1.5" height="22" rx="0.5"/>
+    <rect x="6" y="0" width="1.5" height="22" rx="0.5"/>
+    <rect x="0.5" y="10" width="7" height="1.5" rx="0.5"/>
+    <rect x="3" y="12" width="1.5" height="18" rx="0.5"/>
+  </g>
+  <!-- Spoon (right of cup) -->
+  <g class="logo-icon-fork" transform="translate(57, 26)">
+    <rect x="3" y="10" width="2" height="22" rx="1"/>
+    <ellipse cx="4" cy="7" rx="4" ry="5.5"/>
+  </g>
+
+  <!-- ── Wordmark ── -->
+  <text class="logo-text-main" x="80" y="38">UNIVERSAL</text>
+  <text class="logo-text-sub"  x="80" y="50">CAFÉ &amp; RESTAURANT</text>
+  <text class="logo-tagline"   x="80" y="62">Jharoda Kalan, New Delhi</text>
+</svg>

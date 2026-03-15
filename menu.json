@@ -1,0 +1,106 @@
+{
+  "_meta": {
+    "restaurant": "Universal Café & Restaurant",
+    "lastUpdated": "2024-01-01",
+    "currency": "INR",
+    "note": "All prices marked 0 are [OWNER VERIFY] — update with actual prices"
+  },
+  "categories": [
+    {
+      "id": "starters",
+      "name": "Starters",
+      "icon": "🥢",
+      "description": "Begin your journey with our crispy & flavorful starters",
+      "items": [
+        { "id": "s01", "name": "Veg Spring Roll",        "price": 0,  "veg": true,  "spicy": 1, "desc": "Crispy golden rolls stuffed with seasoned vegetables",        "tags": ["chinese","popular"] },
+        { "id": "s02", "name": "Chicken Spring Roll",    "price": 0,  "veg": false, "spicy": 1, "desc": "Crunchy rolls with minced chicken & vegetables",             "tags": ["chinese"] },
+        { "id": "s03", "name": "Veg Manchurian (Dry)",   "price": 0,  "veg": true,  "spicy": 2, "desc": "Deep-fried veg balls tossed in spicy Manchurian sauce",       "tags": ["chinese","bestseller"] },
+        { "id": "s04", "name": "Chicken Manchurian (Dry)","price": 0,  "veg": false, "spicy": 2, "desc": "Tender chicken in our signature Manchurian sauce",            "tags": ["chinese","bestseller"] },
+        { "id": "s05", "name": "Crispy Corn",             "price": 0,  "veg": true,  "spicy": 2, "desc": "Sweet corn kernels fried till golden with spicy seasoning",   "tags": ["snack","popular"] },
+        { "id": "s06", "name": "Chilli Paneer (Dry)",     "price": 0,  "veg": true,  "spicy": 3, "desc": "Soft paneer cubes tossed in fiery Indo-Chinese sauce",        "tags": ["chinese","bestseller"] },
+        { "id": "s07", "name": "Chilli Chicken (Dry)",    "price": 0,  "veg": false, "spicy": 3, "desc": "Juicy chicken pieces in bold chilli-garlic sauce",            "tags": ["chinese","bestseller"] },
+        { "id": "s08", "name": "Chicken Tikka",           "price": 0,  "veg": false, "spicy": 2, "desc": "Marinated chicken grilled in tandoor with aromatic spices",   "tags": ["north-indian","popular"] },
+        { "id": "s09", "name": "Paneer Tikka",            "price": 0,  "veg": true,  "spicy": 2, "desc": "Cottage cheese marinated in spiced yogurt, tandoor-grilled",  "tags": ["north-indian","popular"] },
+        { "id": "s10", "name": "Veg Seekh Kebab",         "price": 0,  "veg": true,  "spicy": 2, "desc": "Minced vegetable kebabs with herbs on skewers",              "tags": ["north-indian"] }
+      ]
+    },
+    {
+      "id": "chinese-specials",
+      "name": "Chinese Specials",
+      "icon": "🍜",
+      "description": "Authentic Indo-Chinese flavours crafted with care",
+      "items": [
+        { "id": "c01", "name": "Veg Hakka Noodles",        "price": 0, "veg": true,  "spicy": 1, "desc": "Stir-fried noodles with fresh vegetables in soy sauce",       "tags": ["chinese","popular"] },
+        { "id": "c02", "name": "Chicken Hakka Noodles",    "price": 0, "veg": false, "spicy": 1, "desc": "Wok-tossed noodles with tender chicken strips",               "tags": ["chinese"] },
+        { "id": "c03", "name": "Schezwan Noodles (Veg)",   "price": 0, "veg": true,  "spicy": 3, "desc": "Fiery Schezwan sauce noodles with crunchy vegetables",        "tags": ["chinese","spicy"] },
+        { "id": "c04", "name": "Schezwan Noodles (Chkn)",  "price": 0, "veg": false, "spicy": 3, "desc": "Schezwan noodles with succulent chicken pieces",              "tags": ["chinese","spicy"] },
+        { "id": "c05", "name": "Veg Fried Rice",            "price": 0, "veg": true,  "spicy": 1, "desc": "Wok-fried rice with seasonal vegetables & soy",              "tags": ["chinese","popular"] },
+        { "id": "c06", "name": "Chicken Fried Rice",        "price": 0, "veg": false, "spicy": 1, "desc": "Fragrant fried rice with egg and chicken",                   "tags": ["chinese"] },
+        { "id": "c07", "name": "Egg Fried Rice",            "price": 0, "veg": false, "spicy": 1, "desc": "Classic fried rice with scrambled egg",                     "tags": ["chinese"] },
+        { "id": "c08", "name": "Schezwan Fried Rice (Veg)","price": 0, "veg": true,  "spicy": 3, "desc": "Spicy Schezwan fried rice packed with veggies",              "tags": ["chinese","spicy"] },
+        { "id": "c09", "name": "Hot & Sour Soup (Veg)",     "price": 0, "veg": true,  "spicy": 2, "desc": "Tangy thick soup with vegetables and tofu",                 "tags": ["chinese","soup"] },
+        { "id": "c10", "name": "Sweet Corn Soup",           "price": 0, "veg": true,  "spicy": 1, "desc": "Creamy sweet corn soup with mild spices",                   "tags": ["chinese","soup"] },
+        { "id": "c11", "name": "Manchow Soup (Chicken)",    "price": 0, "veg": false, "spicy": 2, "desc": "Rich chicken broth with noodles and crispy toppings",        "tags": ["chinese","soup"] },
+        { "id": "c12", "name": "Veg Manchurian Gravy",      "price": 0, "veg": true,  "spicy": 2, "desc": "Veg balls in a luscious brown Manchurian gravy",            "tags": ["chinese","bestseller"] },
+        { "id": "c13", "name": "Chicken Manchurian Gravy",  "price": 0, "veg": false, "spicy": 2, "desc": "Tender chicken pieces simmered in Manchurian gravy",         "tags": ["chinese","bestseller"] },
+        { "id": "c14", "name": "Chilli Paneer Gravy",       "price": 0, "veg": true,  "spicy": 3, "desc": "Paneer in thick chilli gravy with peppers and onions",       "tags": ["chinese"] },
+        { "id": "c15", "name": "Honey Chilli Chicken",      "price": 0, "veg": false, "spicy": 2, "desc": "Crispy chicken glazed with honey and chilli sauce",          "tags": ["chinese","popular"] }
+      ]
+    },
+    {
+      "id": "north-indian",
+      "name": "North Indian Classics",
+      "icon": "🍛",
+      "description": "Rich, aromatic curries and breads from the heartland",
+      "items": [
+        { "id": "n01", "name": "Dal Makhani",             "price": 0, "veg": true,  "spicy": 1, "desc": "Slow-cooked black lentils in buttery tomato cream sauce",     "tags": ["north-indian","bestseller"] },
+        { "id": "n02", "name": "Paneer Butter Masala",    "price": 0, "veg": true,  "spicy": 2, "desc": "Soft paneer in velvety tomato-butter gravy",                 "tags": ["north-indian","bestseller"] },
+        { "id": "n03", "name": "Shahi Paneer",            "price": 0, "veg": true,  "spicy": 1, "desc": "Royal paneer curry with cashew and cream",                  "tags": ["north-indian","popular"] },
+        { "id": "n04", "name": "Palak Paneer",            "price": 0, "veg": true,  "spicy": 1, "desc": "Fresh spinach gravy with paneer cubes",                     "tags": ["north-indian"] },
+        { "id": "n05", "name": "Kadai Paneer",            "price": 0, "veg": true,  "spicy": 3, "desc": "Paneer with capsicum and spices in a kadai",                 "tags": ["north-indian"] },
+        { "id": "n06", "name": "Butter Chicken",          "price": 0, "veg": false, "spicy": 1, "desc": "Classic murg makhani — creamy tomato-butter chicken curry",  "tags": ["north-indian","bestseller","popular"] },
+        { "id": "n07", "name": "Chicken Kadai",           "price": 0, "veg": false, "spicy": 3, "desc": "Spiced chicken with tomatoes and peppers in a kadai",        "tags": ["north-indian"] },
+        { "id": "n08", "name": "Mutton Rogan Josh",       "price": 0, "veg": false, "spicy": 2, "desc": "Slow-braised mutton in Kashmiri spice gravy",               "tags": ["north-indian","popular"] },
+        { "id": "n09", "name": "Chicken Biryani",         "price": 0, "veg": false, "spicy": 2, "desc": "Fragrant basmati rice layered with spiced chicken",          "tags": ["north-indian","bestseller"] },
+        { "id": "n10", "name": "Veg Biryani",             "price": 0, "veg": true,  "spicy": 2, "desc": "Aromatic basmati with seasonal vegetables and whole spices", "tags": ["north-indian"] },
+        { "id": "n11", "name": "Naan",                    "price": 0, "veg": true,  "spicy": 0, "desc": "Soft leavened bread from tandoor",                          "tags": ["bread"] },
+        { "id": "n12", "name": "Garlic Naan",             "price": 0, "veg": true,  "spicy": 0, "desc": "Naan topped with garlic and butter",                        "tags": ["bread","popular"] },
+        { "id": "n13", "name": "Tandoori Roti",           "price": 0, "veg": true,  "spicy": 0, "desc": "Whole wheat bread baked in tandoor",                        "tags": ["bread"] },
+        { "id": "n14", "name": "Steamed Rice",            "price": 0, "veg": true,  "spicy": 0, "desc": "Plain steamed basmati rice",                               "tags": ["rice"] },
+        { "id": "n15", "name": "Raita",                   "price": 0, "veg": true,  "spicy": 0, "desc": "Chilled yogurt with cucumber and spices",                  "tags": ["accompaniment"] }
+      ]
+    },
+    {
+      "id": "snacks",
+      "name": "Snacks & Street Bites",
+      "icon": "🥙",
+      "description": "Quick bites to satisfy every craving",
+      "items": [
+        { "id": "sn01", "name": "Samosa (2 pcs)",           "price": 0, "veg": true,  "spicy": 2, "desc": "Crispy pastry filled with spiced potatoes and peas",          "tags": ["snack","popular"] },
+        { "id": "sn02", "name": "Veg Momos (6 pcs)",        "price": 0, "veg": true,  "spicy": 1, "desc": "Steamed dumplings with vegetable filling and chutney",       "tags": ["snack","popular"] },
+        { "id": "sn03", "name": "Chicken Momos (6 pcs)",    "price": 0, "veg": false, "spicy": 1, "desc": "Juicy steamed dumplings with minced chicken",               "tags": ["snack","bestseller"] },
+        { "id": "sn04", "name": "Fried Momos (Veg)",        "price": 0, "veg": true,  "spicy": 2, "desc": "Golden-fried dumplings with spicy chutney",                "tags": ["snack"] },
+        { "id": "sn05", "name": "Veg Burger",               "price": 0, "veg": true,  "spicy": 1, "desc": "Crispy veg patty in a toasted bun with fresh toppings",     "tags": ["snack"] },
+        { "id": "sn06", "name": "Chicken Burger",           "price": 0, "veg": false, "spicy": 2, "desc": "Grilled chicken patty burger with lettuce and sauces",      "tags": ["snack","popular"] },
+        { "id": "sn07", "name": "French Fries",             "price": 0, "veg": true,  "spicy": 0, "desc": "Golden crispy fries with seasoning and dipping sauce",      "tags": ["snack"] },
+        { "id": "sn08", "name": "Pav Bhaji",                "price": 0, "veg": true,  "spicy": 2, "desc": "Spiced vegetable mash served with buttered pav",            "tags": ["snack","popular"] }
+      ]
+    },
+    {
+      "id": "beverages",
+      "name": "Beverages",
+      "icon": "☕",
+      "description": "Refresh and recharge with our drinks menu",
+      "items": [
+        { "id": "b01", "name": "Masala Chai",              "price": 0, "veg": true,  "spicy": 0, "desc": "Indian spiced tea brewed with ginger and cardamom",         "tags": ["hot","popular"] },
+        { "id": "b02", "name": "Filter Coffee",            "price": 0, "veg": true,  "spicy": 0, "desc": "South Indian style decoction coffee with milk",             "tags": ["hot"] },
+        { "id": "b03", "name": "Cold Coffee",              "price": 0, "veg": true,  "spicy": 0, "desc": "Chilled coffee blended with milk and ice cream",            "tags": ["cold","popular"] },
+        { "id": "b04", "name": "Mango Lassi",              "price": 0, "veg": true,  "spicy": 0, "desc": "Creamy yogurt blended with fresh mango",                   "tags": ["cold","popular"] },
+        { "id": "b05", "name": "Sweet Lassi",              "price": 0, "veg": true,  "spicy": 0, "desc": "Chilled sweetened yogurt drink",                          "tags": ["cold"] },
+        { "id": "b06", "name": "Fresh Lime Soda",          "price": 0, "veg": true,  "spicy": 0, "desc": "Refreshing lime juice with sparkling soda",               "tags": ["cold"] },
+        { "id": "b07", "name": "Soft Drinks",              "price": 0, "veg": true,  "spicy": 0, "desc": "Pepsi / Coke / Sprite / 7UP — 300ml",                     "tags": ["cold"] },
+        { "id": "b08", "name": "Mineral Water",            "price": 0, "veg": true,  "spicy": 0, "desc": "500ml / 1L packaged drinking water",                     "tags": ["water"] }
+      ]
+    }
+  ]
+}

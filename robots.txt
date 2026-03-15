@@ -1,0 +1,24 @@
+# robots.txt — Universal Café & Restaurant
+# [OWNER VERIFY] Replace domain with actual URL
+# https://universalcafe.in/robots.txt
+
+User-agent: *
+Allow: /
+Disallow: /pages/admin.html   # Keep admin panel private
+Disallow: /data/               # Keep raw JSON private from scrapers
+
+# Sitemap
+Sitemap: https://universalcafe.in/sitemap.xml
+
+# Allow common bots
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /

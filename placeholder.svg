@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#F5F5F5"/>
+  <rect x="20" y="20" width="360" height="260" rx="8" fill="#E0E0E0"/>
+  <!-- Food icon suggestion -->
+  <text x="200" y="130" font-family="Arial" font-size="64" text-anchor="middle" dominant-baseline="middle">🍛</text>
+  <text x="200" y="195" font-family="Arial" font-size="14" text-anchor="middle" fill="#9E9E9E" font-weight="bold">OWNER VERIFY:</text>
+  <text x="200" y="215" font-family="Arial" font-size="12" text-anchor="middle" fill="#BDBDBD">Replace with real food photo</text>
+  <text x="200" y="235" font-family="Arial" font-size="11" text-anchor="middle" fill="#BDBDBD">Recommended: 800×600px WebP</text>
+</svg>

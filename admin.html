@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Panel | Universal Café & Restaurant</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Open+Sans:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .admin-header { background: var(--charcoal); color: white; padding: 1rem 1.5rem; display: flex; align-items: center; justify-content: space-between; }
+    .admin-header h1 { font-size: 1.3rem; color: white; }
+    .admin-main { max-width: 1100px; margin: 2rem auto; padding: 0 1.5rem; }
+    .admin-cat-section { margin-bottom: 3rem; }
+    .admin-cat-section h3 { font-size: 1.2rem; margin-bottom: 1rem; padding-bottom: .5rem; border-bottom: 2px solid var(--grey-mid); }
+    .admin-items-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+    .admin-item-card { background: white; border: 1px solid var(--grey-mid); border-radius: var(--radius); padding: 1rem; font-size: .88rem; }
+    .admin-price-row { display: flex; align-items: center; gap: .5rem; }
+    .admin-price-row label { white-space: nowrap; }
+    .admin-add-form { background: var(--cream); border: 2px dashed var(--red); border-radius: var(--radius); padding: 1.75rem; margin-bottom: 3rem; }
+    .admin-add-form h3 { margin-bottom: 1.25rem; color: var(--red); }
+    #save-btn { position: sticky; bottom: 1rem; z-index: 100; margin: 1rem 0; }
+    .admin-tip { background: #E3F2FD; border-left: 4px solid #1565C0; padding: .75rem 1rem; border-radius: 4px; font-size: .85rem; color: #1565C0; margin-bottom: 2rem; }
+  </style>
+  <script src="../js/config.js"></script>
+</head>
+<body>
+
+  <div class="admin-banner">
+    🔒 ADMIN PANEL — For restaurant owner use only. Do not share this URL. [OWNER VERIFY: Protect with password in production]
+  </div>
+
+  <header class="admin-header">
+    <h1>🍛 Universal Café — Menu Admin</h1>
+    <a href="../" class="btn btn-outline btn-sm">← Back to Site</a>
+  </header>
+
+  <main class="admin-main" id="main-content">
+
+    <div class="admin-tip">
+      <strong>💡 How to use:</strong>
+      Edit prices and details below, then click <strong>Save Changes</strong>.
+      A <code>menu.json</code> file will download — replace <code>data/menu.json</code> on your server with this file.
+      All items with ₹0 price will show "VERIFY" on the public site.
+    </div>
+
+    <!-- Save Button -->
+    <div style="display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:2rem">
+      <button id="save-btn" class="btn btn-primary btn-lg" onclick="saveMenu()">
+        💾 Save &amp; Download menu.json
+      </button>
+      <button class="btn btn-outline-red" onclick="exportMenuPDF()">📄 Export Menu PDF</button>
+    </div>
+
+    <!-- Add New Item Form -->
+    <div class="admin-add-form">
+      <h3>➕ Add New Menu Item</h3>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem">
+        <div class="form-group">
+          <label for="new-item-cat">Category *</label>
+          <select id="new-item-cat" name="cat">
+            <!-- Populated by JS -->
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="new-item-name">Name *</label>
+          <input type="text" id="new-item-name" placeholder="e.g. Paneer Tikka Masala">
+        </div>
+        <div class="form-group">
+          <label for="new-item-price">Price (₹)</label>
+          <input type="number" id="new-item-price" min="0" step="5" placeholder="e.g. 180">
+        </div>
+        <div class="form-group">
+          <label for="new-item-veg">Type</label>
+          <select id="new-item-veg">
+            <option value="true">Vegetarian</option>
+            <option value="false">Non-Vegetarian</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group" style="margin-top:.75rem">
+        <label for="new-item-desc">Description</label>
+        <textarea id="new-item-desc" placeholder="Short description of the dish…" style="min-height:60px"></textarea>
+      </div>
+      <button class="btn btn-primary" onclick="addNewItem()">Add Item</button>
+    </div>
+
+    <!-- Menu Editor — rendered by admin.js -->
+    <div id="admin-menu-editor">
+      <p style="text-align:center;padding:3rem;color:var(--charcoal-60)">Loading menu editor…</p>
+    </div>
+
+    <div style="margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap">
+      <button class="btn btn-primary btn-lg" onclick="saveMenu()">💾 Save &amp; Download menu.json</button>
+    </div>
+
+    <div style="margin-top:3rem;padding:1.5rem;background:var(--grey);border-radius:var(--radius);font-size:.88rem">
+      <h4 style="margin-bottom:.75rem">📋 Deployment Checklist</h4>
+      <ul style="list-style:none;display:flex;flex-direction:column;gap:.5rem">
+        <li><label><input type="checkbox"> Update all menu prices in this panel</label></li>
+        <li><label><input type="checkbox"> Download and replace <code>data/menu.json</code></label></li>
+        <li><label><input type="checkbox"> Update phone numbers in <code>js/config.js</code></label></li>
+        <li><label><input type="checkbox"> Replace hero background image</label></li>
+        <li><label><input type="checkbox"> Add real food photos to <code>assets/images/</code></label></li>
+        <li><label><input type="checkbox"> Update Google Maps embed URL</label></li>
+        <li><label><input type="checkbox"> Add GA4 Measurement ID to config.js</label></li>
+        <li><label><input type="checkbox"> Replace placeholder reviews with real ones</label></li>
+        <li><label><input type="checkbox"> Update social media links in config.js</label></li>
+        <li><label><input type="checkbox"> Review Privacy Policy and Terms of Service</label></li>
+        <li><label><input type="checkbox"> Test on mobile device</label></li>
+        <li><label><input type="checkbox"> Run Google Lighthouse audit</label></li>
+      </ul>
+    </div>
+  </main>
+
+  <script defer src="../js/admin.js"></script>
+</body>
+</html>
